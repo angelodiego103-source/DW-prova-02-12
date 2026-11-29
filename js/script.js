@@ -7,7 +7,7 @@ email_aluno: diego.angelo@aluno.cps.sp.gov.br
 turma: WEBI-ISW028-A
 **/
 
-const formulario = document.querySelector("form");
+const formulario = document.querySelector(".form-index");
 
 if (formulario) {
     const email = document.querySelector("#email");

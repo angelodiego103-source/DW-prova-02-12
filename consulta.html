@@ -17,36 +17,40 @@ turma: WEBI-ISW028-A
 
     <title>Consulta</title>
 </head>
-<body>
-    <h1>Consulta de Informações</h1>
+<body class="consulta-body">
 
-    <form>
-    <label for="pesquisa">Pesquisar:</label>
-    <input type="text" id="pesquisa" name="pesquisa">
-    </form>
+    <div class="consulta-container">
+        <h1>Consulta de Informações</h1>
 
-    <table id="tabela">
-        <tr>
-            <th>Nome</th>
-            <th>Email</th>
-            <th>Cargo</th>
-        </tr>
-        <tr>
-            <td>Coragem</td>
-            <td>naosei@gmail.com</td>
-            <td>Desenvolvedor Front-End</td>
-        </tr>
-        <tr>
-            <td>João</td>
-            <td>naosei1@gmail.com</td>
-            <td>Desenvolvedor Back-End</td>
-        </tr>
-        <tr>
-            <td>Maria</td>
-            <td>naosei2@gmail.com</td>
-            <td>Desenvolvedor Fullstack</td>
-        </tr>
-    </table>
+        <form>
+            <label for="pesquisa">Pesquisar:</label>
+            <input class="pesquisa-consulta" type="text" id="pesquisa" name="pesquisa">
+        </form>
+
+        <table id="tabela">
+            <tr>
+                <th>Nome</th>
+                <th>Email</th>
+                <th>Cargo</th>
+            </tr>
+            <tr>
+                <td>Coragem</td>
+                <td>naosei@gmail.com</td>
+                <td>Desenvolvedor Front-End</td>
+            </tr>
+            <tr>
+                <td>João</td>
+                <td>naosei1@gmail.com</td>
+                <td>Desenvolvedor Back-End</td>
+            </tr>
+            <tr>
+                <td>Maria</td>
+                <td>naosei2@gmail.com</td>
+                <td>Desenvolvedor Fullstack</td>
+            </tr>
+        </table>
+
+    </div>
 
     <script src="js/script.js"></script>
 </body>
